@@ -41,6 +41,6 @@ See `references/herramientas-y-extractores.md` for public sources, permission bo
 - It does not redraw icons: it uses only original site assets or a library supplied by the user.
 - It does not claim complete coverage without a verifiable URL × viewport × state matrix.
 
-## Publishing
+## License
 
-Choose an explicit license before publishing and review the licences and terms of optional dependencies. This repository does not vendor Firecrawl, Figma, html.to.design, SkillUI, Playwright or uSpec code.
+Released under the [MIT License](LICENSE). Review the licences and terms of optional dependencies before using them. This repository does not vendor Firecrawl, Figma, html.to.design, SkillUI, Playwright or uSpec code.
