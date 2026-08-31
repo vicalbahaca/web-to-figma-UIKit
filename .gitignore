@@ -1,0 +1,6 @@
+.DS_Store
+*.local.md
+.uspec-cache/
+benchmark-output/
+screenshots/
+evidence/

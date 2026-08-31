@@ -1,0 +1,3 @@
+interface:
+  display_name: "Web UI Kit Audit"
+  short_description: "Verified captures and atomic UI kits from public websites"
